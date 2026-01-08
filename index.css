@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0f172a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, sans-serif;
+}
+
+.app {
+  background: #020617;
+  padding: 2rem;
+  border-radius: 16px;
+  color: white;
+  text-align: center;
+  width: 360px;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: #10b981;
+  color: black;
+}
+
+
+.song-list {
+  margin-bottom: 1rem;
+}
+
+.song {
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.song:hover {
+  background: #1e293b;
+}
+
+.song.active {
+  background: #10b981;
+  color: black;
+}
+
+
+.progress {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 1rem 0;
+}
+
+.progress input {
+  flex: 1;
+}
